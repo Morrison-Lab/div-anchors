@@ -100,6 +100,26 @@ def is_prime(n):
     return n > 1 and all(n % d for d in range(2, n))
 ```
 
+## Callouts
+
+Hover over a callout to see the anchor at the end of its title.
+
+::: {.callout-note}
+## A callout with no id
+
+Its link is made from its title.
+:::
+
+::: {#own-id .callout-tip collapse="true"}
+## A folded callout with its own id
+
+The link leaves the callout folded, and the rest of the title bar opens it.
+:::
+
+::: {.callout-warning}
+This callout has no title and no id, so it gets no anchor.
+:::
+
 ## Proof (without anchor, unnumbered)
 
 ::: {.proof}

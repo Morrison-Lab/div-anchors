@@ -5,7 +5,7 @@
 <!-- badges: end -->
 
 A [Quarto](https://quarto.org/) extension that adds visual URL anchor links to
-theorem and proof divs for HTML output, similarly to the built-in
+theorem and proof divs, figures and callouts for HTML output, similarly to the built-in
 `anchor-sections` option for section headings.
 
 ## Demo
@@ -122,6 +122,20 @@ get the same caption anchor,
 because Quarto renders every cross-reference float the same way.
 Quarto 1.3 renders a table or listing without that markup,
 so there they get no caption anchor.
+
+A callout gets an anchor at the end of its title.
+The anchor uses the callout's own id.
+A callout that has a title but no id gets an id made from the title,
+as Pandoc makes one for a heading:
+`## Check the units` in a callout gives `#callout-check-the-units`,
+and a repeated title gets `-1`, `-2` and so on.
+Give the callout its own id (`::: {#my-id .callout-note}`)
+when its link must survive a change of title.
+These callouts get no anchor:
+
+- a callout with neither a title nor an id
+- a callout that only frames a theorem, a proof or a float, whose own link is already there
+- a callout in revealjs slides
 
 Level-1 section headings get Quarto's own link icon.
 Quarto's `anchor-sections` marks only level 2 to 6,
