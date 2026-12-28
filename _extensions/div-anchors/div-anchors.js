@@ -184,7 +184,30 @@
     });
   }
 
+  /**
+   * Let Quarto's `anchor-sections` link level-1 section headings too.
+   *
+   * Quarto marks h2 to h6 with the `anchored` class and gives each marked
+   * heading its link icon, but it leaves out h1, so a page whose sections
+   * are level 1, or a heading that a filter adds, has no link to copy.
+   * Marking the heading before Quarto's own script runs gives it the same
+   * icon. The page title is an h1 outside any <section>, so it gets none.
+   * With `anchor-sections: false` nothing reads the class.
+   */
+  function markSectionHeadings() {
+    if (document.querySelector(".reveal")) {
+      return;
+    }
+    document.querySelectorAll("section[id] > h1").forEach(function (heading) {
+      heading.classList.add("anchored");
+      if (!heading.dataset.anchorId) {
+        heading.dataset.anchorId = heading.parentElement.id;
+      }
+    });
+  }
+
   function addAllAnchors() {
+    markSectionHeadings();
     addDivAnchors();
     addFigureAnchors();
   }

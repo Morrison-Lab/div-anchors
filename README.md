@@ -15,30 +15,30 @@ See [`example.qmd`](example.qmd) for a live demonstration.
 ## Installation
 
 ```bash
-quarto add d-morrison/div-anchors
+quarto add Morrison-Lab/div-anchors
 ```
 
-This will install the extension in the `_extensions/d-morrison/div-anchors/`
+This will install the extension in the `_extensions/Morrison-Lab/div-anchors/`
 directory of your Quarto project.
 
 ## Usage
 
-After installation, the extension is available as `d-morrison/div-anchors`
-(the command `quarto add` creates `_extensions/d-morrison/div-anchors/`).
+After installation, the extension is available as `Morrison-Lab/div-anchors`
+(the command `quarto add` creates `_extensions/Morrison-Lab/div-anchors/`).
 
 To apply the extension to a **single document**, add it to the document's
 front matter:
 
 ```yaml
 filters:
-  - d-morrison/div-anchors
+  - Morrison-Lab/div-anchors
 ```
 
 To apply it to **every document in a project**, add it to `_quarto.yml`:
 
 ```yaml
 filters:
-  - d-morrison/div-anchors
+  - Morrison-Lab/div-anchors
 ```
 
 ### Supported div types
@@ -68,7 +68,7 @@ The supported theorem environments are:
 ---
 title: "My Document"
 filters:
-  - d-morrison/div-anchors
+  - Morrison-Lab/div-anchors
 format:
   html: default
 ---
@@ -122,6 +122,11 @@ get the same caption anchor,
 because Quarto renders every cross-reference float the same way.
 Quarto 1.3 renders a table or listing without that markup,
 so there they get no caption anchor.
+
+Level-1 section headings get Quarto's own link icon.
+Quarto's `anchor-sections` marks only level 2 to 6,
+so a page whose sections are level 1 has no link to copy without this.
+Turning `anchor-sections` off turns these off too.
 
 ## Acknowledgements
 
