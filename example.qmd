@@ -109,3 +109,7 @@ The outer shape is a square with side $a + b$, so
 $(a + b)^2 = c^2 + 4 \cdot \tfrac{1}{2}ab$,
 which simplifies to $a^2 + b^2 = c^2$.
 :::
+
+# A level-1 section
+
+Hover over this heading to see the link that Quarto adds only to level 2 to 6.
