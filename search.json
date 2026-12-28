@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "div-anchors",
     "section": "",
-    "text": "div-anchors is a Quarto extension that adds visual URL anchor links to theorem and proof divs for HTML output, similarly to the built-in anchor-sections option for section headings.\n\n\nquarto add Morrison-Lab/div-anchors\n\n\n\nAdd the extension to your document’s front matter:\nfilters:\n  - Morrison-Lab/div-anchors\nOr add it to _quarto.yml to apply it to every document in a project:\nfilters:\n  - Morrison-Lab/div-anchors\n\n\n\nSee the Div Anchors Extension Demo for a live demonstration of all supported theorem types.\n\n\n\nSource code is available at https://github.com/Morrison-Lab/div-anchors."
+    "text": "div-anchors is a Quarto extension that adds visual URL anchor links to theorem and proof divs, figures and callouts for HTML output, similarly to the built-in anchor-sections option for section headings.\n\n\nquarto add Morrison-Lab/div-anchors\n\n\n\nAdd the extension to your document’s front matter:\nfilters:\n  - Morrison-Lab/div-anchors\nOr add it to _quarto.yml to apply it to every document in a project:\nfilters:\n  - Morrison-Lab/div-anchors\n\n\n\nSee the Div Anchors Extension Demo for a live demonstration of all supported theorem types.\n\n\n\nSource code is available at https://github.com/Morrison-Lab/div-anchors."
   },
   {
     "objectID": "index.html#installation",
@@ -91,10 +91,17 @@
     "text": "0.7 Listings\nHover over Listing 1 to see the anchor after its caption.\n\n\n\nListing 1: A function that tests whether a number is prime.\n\n\ndef is_prime(n):\n    return n &gt; 1 and all(n % d for d in range(2, n))"
   },
   {
+    "objectID": "example.html#callouts",
+    "href": "example.html#callouts",
+    "title": "Div Anchors Extension Demo",
+    "section": "0.8 Callouts",
+    "text": "0.8 Callouts\nHover over a callout to see the anchor at the end of its title.\n\n\n\n\n\n\nNoteA callout with no id\n\n\n\nIts link is made from its title.\n\n\n\n\n\n\n\n\nTipA folded callout with its own id\n\n\n\n\n\nThe link leaves the callout folded, and the rest of the title bar opens it.\n\n\n\n\n\n\n\n\n\nWarning\n\n\n\nThis callout has no title and no id, so it gets no anchor."
+  },
+  {
     "objectID": "example.html#proof-without-anchor-unnumbered",
     "href": "example.html#proof-without-anchor-unnumbered",
     "title": "Div Anchors Extension Demo",
-    "section": "0.8 Proof (without anchor, unnumbered)",
-    "text": "0.8 Proof (without anchor, unnumbered)\n\nProof. Let \\(a\\) and \\(b\\) be the legs of a right triangle and \\(c\\) the hypotenuse. Arrange four copies of the triangle around a square with side \\(c\\). The outer shape is a square with side \\(a + b\\), so \\((a + b)^2 = c^2 + 4 \\cdot \\tfrac{1}{2}ab\\), which simplifies to \\(a^2 + b^2 = c^2\\)."
+    "section": "0.9 Proof (without anchor, unnumbered)",
+    "text": "0.9 Proof (without anchor, unnumbered)\n\nProof. Let \\(a\\) and \\(b\\) be the legs of a right triangle and \\(c\\) the hypotenuse. Arrange four copies of the triangle around a square with side \\(c\\). The outer shape is a square with side \\(a + b\\), so \\((a + b)^2 = c^2 + 4 \\cdot \\tfrac{1}{2}ab\\), which simplifies to \\(a^2 + b^2 = c^2\\)."
   }
 ]

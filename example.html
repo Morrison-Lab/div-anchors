@@ -82,8 +82,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-564dc524ab3cb7df09cf0dfcbec49bb2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script src="site_libs/quarto-contrib/div-anchors-1.3.0/div-anchors.js"></script>
-<link href="site_libs/quarto-contrib/div-anchors-1.3.0/div-anchors.css" rel="stylesheet">
+<script src="site_libs/quarto-contrib/div-anchors-1.4.0/div-anchors.js"></script>
+<link href="site_libs/quarto-contrib/div-anchors-1.4.0/div-anchors.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -337,8 +337,54 @@ Listing&nbsp;1: A function that tests whether a number is prime.
 </figure>
 </div>
 </section>
-<section id="proof-without-anchor-unnumbered" class="level2" data-number="0.8">
-<h2 data-number="0.8" class="anchored" data-anchor-id="proof-without-anchor-unnumbered"><span class="header-section-number">0.8</span> Proof (without anchor, unnumbered)</h2>
+<section id="callouts" class="level2" data-number="0.8">
+<h2 data-number="0.8" class="anchored" data-anchor-id="callouts"><span class="header-section-number">0.8</span> Callouts</h2>
+<p>Hover over a callout to see the anchor at the end of its title.</p>
+<div id="callout-a-callout-with-no-id" class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>A callout with no id
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Its link is made from its title.</p>
+</div>
+</div>
+<div id="own-id" class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>A folded callout with its own id
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The link leaves the callout folded, and the rest of the title bar opens it.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This callout has no title and no id, so it gets no anchor.</p>
+</div>
+</div>
+</section>
+<section id="proof-without-anchor-unnumbered" class="level2" data-number="0.9">
+<h2 data-number="0.9" class="anchored" data-anchor-id="proof-without-anchor-unnumbered"><span class="header-section-number">0.9</span> Proof (without anchor, unnumbered)</h2>
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> be the legs of a right triangle and <span class="math inline">\(c\)</span> the hypotenuse. Arrange four copies of the triangle around a square with side <span class="math inline">\(c\)</span>. The outer shape is a square with side <span class="math inline">\(a + b\)</span>, so <span class="math inline">\((a + b)^2 = c^2 + 4 \cdot \tfrac{1}{2}ab\)</span>, which simplifies to <span class="math inline">\(a^2 + b^2 = c^2\)</span>.</p>
 </div>
