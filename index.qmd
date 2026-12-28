@@ -12,7 +12,7 @@ similarly to the built-in `anchor-sections` option for section headings.
 ## Installation
 
 ```bash
-quarto add d-morrison/div-anchors
+quarto add Morrison-Lab/div-anchors
 ```
 
 ## Usage
@@ -21,14 +21,14 @@ Add the extension to your document's front matter:
 
 ```yaml
 filters:
-  - d-morrison/div-anchors
+  - Morrison-Lab/div-anchors
 ```
 
 Or add it to `_quarto.yml` to apply it to every document in a project:
 
 ```yaml
 filters:
-  - d-morrison/div-anchors
+  - Morrison-Lab/div-anchors
 ```
 
 ## Demo
@@ -39,6 +39,6 @@ of all supported theorem types.
 ## Source
 
 Source code is available at
-<https://github.com/d-morrison/div-anchors>.
+<https://github.com/Morrison-Lab/div-anchors>.
 
 
