@@ -6,7 +6,7 @@ format: html
 # Welcome {.unnumbered}
 
 **div-anchors** is a [Quarto](https://quarto.org/) extension that adds
-visual URL anchor links to theorem and proof divs for HTML output,
+visual URL anchor links to theorem and proof divs, figures and callouts for HTML output,
 similarly to the built-in `anchor-sections` option for section headings.
 
 ## Installation
